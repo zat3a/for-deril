@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="bday.png" />
+  <title>happy birthday sayangku!</title>
+  <link rel="icon" href="https://i.pinimg.com/736x/36/d1/6e/36d16ec37f7beb704bf94a7fc4841a7a.jpg">
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #b5456a;
+      font-family: 'Montserrat', 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .page {
+      height: 100vh;
+      width: 100vw;
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1s ease;
+    }
+
+    .page.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .highlight {
+      color: #9f5763;
+      font-weight: bold;
+    }
+
+    .button {
+      background-color: #faa8c5;
+      color: #7a3a48;
+      border: none;
+      border-radius: 25px;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-top: 30px;
+      transition: background 0.3s;
+    }
+
+    .button:hover {
+      background-color: #c45f95;
+    }
+
+    img {
+      max-width: 70vw;
+      max-height: 50vh;
+      margin-bottom: 20px;
+    }
+
+    .letter {
+      white-space: pre-line;
+      font-size: 1.1rem;
+      max-width: 600px;
+      text-align: left;
+      border-left: 3px solid #be5494;
+      padding-left: 15px;
+      min-height: 200px;
+    }
+
+    .falling {
+      position: fixed;
+      top: -30px;
+      font-size: 24px;
+      animation: fall linear infinite;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    .pink-heart {
+      color: #d57384;
+    }
+
+    .yellow-star {
+      color: #facc15;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      .button {
+        padding: 10px 20px;
+        font-size: 1rem;
+      }
+
+      .letter {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page active" id="page1">
+    <img src="1.gif" alt="Cute Icon" />
+    <h1>happy birthday <span class="highlight">sayangku!</span></h1>
+    <p>ada lagi...click the button bellow plish ✨</p>
+    <button class="button" onclick="goToPage(2)">tap ‹𝟹</button>
+  </div>
+
+  <div class="page" id="page2">
+    <img src="2.gif" alt="Envelope" />
+    <p>to more birthdays together.
+happiest 21st birthday, baby.</p>
+    <button class="button" onclick="goToPage(3)">open here ‹𝟹</button>
+  </div>
+
+  <div class="page" id="page3">
+    <img src="3.gif" alt="Heart Icon" />
+    <p>please suka apa aku buat ni kalau tak kite majokkk!!!!</p>
+    <button class="button" onclick="goToPage(4)"> ‹𝟹</button>
+  </div>
+
+  <div class="page" id="page4">
+    <img src="4.gif" alt="Love Note" />
+    <p>hehe ni last, i wrote something for u, hope u enjoy reading it hihi 🎂</p>
+    <button class="button" onclick="goToPage(5)">here here ‹𝟹</button>
+
+  </div>
+
+  <div class="page" id="page5">
+    <img src="image1.jpg" alt="Cute Love" />
+    <h1>you deserve everything life has to offer you sayang, <br>
+      happy happy happy birthday love ♡</h1>
+    <p>i hope this year and the coming years will bring you endless joy, success!!
+       ++ with me by your side ofc :p </p>
+    <button class="button" onclick="goToPage(6)">click here (..◜ᴗ◝..)</button>
+  </div>
+
+  <div class="page" id="page6">
+    <img src="image2.jpg" alt="Cute Love" />
+    <h1>wishing the most amazing day to the guy <br>
+      who makes my world a better place ♡</h1>
+    <p>everyday is better with you in it bb</p>
+    <button class="button" onclick="goToPage(7)">MOREE!!!˖᯽ ݁˖</button>
+  </div>
+
+    <div class="page" id="page7">
+    <img src="image.jpg" alt="Cute Love" />
+    <h1>let's take a looot of picture bareng! <br> kangen bgt mau take pic with u bb</h1>
+    <p>have a wonderful birthday my sayang 🎂</p>
+    <button class="button" onclick="goToPage(8)">last page next ❀</button>
+  </div>
+
+  <div class="page" id="page8" style="font-family: 'Montserrat', sans-serif;">
+    <h2>happy birthday daril muhammad rafan syah!! ˚ ༘ ೀ⋆｡˚</h2>
+    <div class="letter" id="letterText" style="white-space: pre-line; font-size: 1.05rem; max-height: 300px; overflow-y: auto; line-height: 1.6; border-left: 3px solid #3399ff; padding-left: 15px; margin-top: 20px;"></div>
+
+  </div>
+
+  <audio id="bg-music" src="party.mp3" autoplay loop muted></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    const fullLetter = `on this special day on the day my sayang was born (maci ibu sebab lahirkan an amazing man hehe), i wish you nothing but the very best in life. may all your dreams do come true, and may happiness be with you every step of the way bb. and if things don't go as you want, i hope you will not stop trying and never give up yaa. i hope one day impian kamu tercapai sayang, to build a studio of your own, be a successful game developer and have a happy family with me (aamiin). don't be too hard on yourself ya sayang, don't forget to take a break when you need it. insyaAllah, everything will be just fine in the end. may Allah bless you dengan kesihatan yang baik, rezeki yang tak putus putus dan bahagia selalu. may He grant what your heart truly desires bb. 
+
+    semoga yang baik baik aja untuk kamu. semoga semesta selalu berpihak kepada kamu sayang. aku akan selalu doakan yang terbaik buat kamu bb. aku akan selalu bangga sama kamu, no matter what happens.
+
+    you are never alone in this journey of life sayang. aku selalu ada untuk kamu, to listen to you ranting about anything pun!! love you so muchhhhh derilkuuu!! happy birthday again sayangku!!
+
+from: pacarmu yang selalu sayang kamu hihi ♡`;
+
+    function goToPage(pageNum) {
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(p => p.classList.remove('active'));
+      const next = document.getElementById(`page${pageNum}`);
+      next.classList.add('active');
+
+      if (pageNum === 8) {
+        const music = document.getElementById("bg-music");
+        music.muted = false;
+        music.play().catch(e => console.log("Autoplay blocked:", e));
+
+        confetti({ particleCount: 150, spread: 100, origin: { y: 0.6 } });
+        typeText(fullLetter, document.getElementById('letterText'), 25);
+        startFallingSymbols();
+      }
+    }
+
+    function typeText(text, element, speed) {
+      element.innerHTML = '';
+      let i = 0;
+      function type() {
+        if (i < text.length) {
+          element.innerHTML += text.charAt(i);
+          element.scrollTop = element.scrollHeight;
+          i++;
+          setTimeout(type, speed);
+        }
+      }
+      type();
+    }
+
+    function startFallingSymbols() {
+      setInterval(() => {
+        const el = document.createElement('div');
+        el.classList.add('falling');
+        const isBlueHeart = Math.random() < 0.5;
+        el.innerText = isBlueHeart ? '🩷' : (Math.random() < 0.5 ? '⭐' : '🪼');
+        el.style.position = 'fixed';
+        el.style.top = '-30px';
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.fontSize = '24px';
+        el.style.animation = `fall ${3 + Math.random() * 2}s linear forwards`;
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 6000);
+      }, 300);
+    }
+
+    const style = document.createElement('style');
+    style.innerHTML = `
+      @keyframes fall {
+        to {
+          transform: translateY(110vh);
+          opacity: 0;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
